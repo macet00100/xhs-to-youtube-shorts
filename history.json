@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T12:20:28.667615+00:00",
+  "last_updated": "2026-11-29T12:19:20.569418+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -136,6 +136,14 @@
       "youtube_id": "LhNceyz_tx4",
       "facebook_id": "1807209837240803",
       "processed_at": "2026-11-28T12:20:28.667464+00:00"
+    },
+    {
+      "note_id": "665eebb9000000000e030505",
+      "title": "非常爱画画的骷髅先生",
+      "vi_title": "Khi Bộ Xương Nghiện Vẽ Gặp Cú Sốc Tinh Thần Cực Mạnh!",
+      "youtube_id": "1eeCdC3qJ9U",
+      "facebook_id": "2066489407400915",
+      "processed_at": "2026-11-29T12:19:20.569263+00:00"
     }
   ]
 }
