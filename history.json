@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T12:19:20.569418+00:00",
+  "last_updated": "2026-11-30T12:21:01.675713+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -144,6 +144,14 @@
       "youtube_id": "1eeCdC3qJ9U",
       "facebook_id": "2066489407400915",
       "processed_at": "2026-11-29T12:19:20.569263+00:00"
+    },
+    {
+      "note_id": "666354ba000000000e0306b4",
+      "title": "非常和蔼的上帝",
+      "vi_title": "Khi Thần Chết Cũng Phải Bất Lực Vì Con Sâu Rượu Này!",
+      "youtube_id": "uY_x2M0-aCg",
+      "facebook_id": "2105350286777191",
+      "processed_at": "2026-11-30T12:21:01.675511+00:00"
     }
   ]
 }
