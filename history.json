@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T12:21:01.675713+00:00",
+  "last_updated": "2026-12-01T12:19:12.781727+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -152,6 +152,14 @@
       "youtube_id": "uY_x2M0-aCg",
       "facebook_id": "2105350286777191",
       "processed_at": "2026-11-30T12:21:01.675511+00:00"
+    },
+    {
+      "note_id": "6664aaa9000000000e0333e9",
+      "title": "非常想造反的骷髅先生",
+      "vi_title": "Bộ xương muốn \"phản động\" và cái kết cực thốn!",
+      "youtube_id": "mu6GEbRIZKU",
+      "facebook_id": "2862117290857295",
+      "processed_at": "2026-12-01T12:19:12.781579+00:00"
     }
   ]
 }
