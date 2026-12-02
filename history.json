@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T12:19:12.781727+00:00",
+  "last_updated": "2026-12-02T11:43:18.987918+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -160,6 +160,14 @@
       "youtube_id": "mu6GEbRIZKU",
       "facebook_id": "2862117290857295",
       "processed_at": "2026-12-01T12:19:12.781579+00:00"
+    },
+    {
+      "note_id": "66673f9f000000000e03293b",
+      "title": "非常善于救人的热心群众",
+      "vi_title": "Cứu người kiểu gì thế này trời?",
+      "youtube_id": "NNT-HHFxHWE",
+      "facebook_id": "1503168361677102",
+      "processed_at": "2026-12-02T11:43:18.987749+00:00"
     }
   ]
 }
