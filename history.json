@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T11:43:18.987918+00:00",
+  "last_updated": "2026-12-03T12:20:15.627506+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -168,6 +168,14 @@
       "youtube_id": "NNT-HHFxHWE",
       "facebook_id": "1503168361677102",
       "processed_at": "2026-12-02T11:43:18.987749+00:00"
+    },
+    {
+      "note_id": "6669ac6000000000060063d7",
+      "title": "非常体贴员工的老板",
+      "vi_title": "Ông chủ sếp hạng quốc tế: Cho nhân viên ngủ bù cực đỉnh!",
+      "youtube_id": "CdWOlj7kAAA",
+      "facebook_id": "1561931812427302",
+      "processed_at": "2026-12-03T12:20:15.627344+00:00"
     }
   ]
 }
