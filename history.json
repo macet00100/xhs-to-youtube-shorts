@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T12:20:15.627506+00:00",
+  "last_updated": "2026-12-04T12:19:20.278412+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -176,6 +176,14 @@
       "youtube_id": "CdWOlj7kAAA",
       "facebook_id": "1561931812427302",
       "processed_at": "2026-12-03T12:20:15.627344+00:00"
+    },
+    {
+      "note_id": "666c18660000000006007be1",
+      "title": "非常爱咬人的骷髅先生",
+      "vi_title": "Chơi game bắn súng cổ điển cực đỉnh!",
+      "youtube_id": "Yrq2_gwassY",
+      "facebook_id": "1178290324692173",
+      "processed_at": "2026-12-04T12:19:20.278274+00:00"
     }
   ]
 }
