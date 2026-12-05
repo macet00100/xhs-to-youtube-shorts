@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T12:19:20.278412+00:00",
+  "last_updated": "2026-12-05T12:19:41.741001+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -184,6 +184,14 @@
       "youtube_id": "Yrq2_gwassY",
       "facebook_id": "1178290324692173",
       "processed_at": "2026-12-04T12:19:20.278274+00:00"
+    },
+    {
+      "note_id": "666d041f00000000060074dd",
+      "title": "非常善于分享的同事",
+      "vi_title": "Đồng nghiệp hay ho thế này thì ai mà chịu nổi!",
+      "youtube_id": "TJniQ5MdNKk",
+      "facebook_id": "1505015785062423",
+      "processed_at": "2026-12-05T12:19:41.740819+00:00"
     }
   ]
 }
