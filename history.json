@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T12:19:41.741001+00:00",
+  "last_updated": "2026-12-06T12:20:55.613056+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -192,6 +192,14 @@
       "youtube_id": "TJniQ5MdNKk",
       "facebook_id": "1505015785062423",
       "processed_at": "2026-12-05T12:19:41.740819+00:00"
+    },
+    {
+      "note_id": "666fd1a9000000000e03367a",
+      "title": "得到赏识的便利店店员",
+      "vi_title": "Nhân Viên Tiện Lợi Ăn Hối Lộ Bị Phát Hiện?",
+      "youtube_id": "yHHTRrXIP8U",
+      "facebook_id": "1417535843524492",
+      "processed_at": "2026-12-06T12:20:55.612878+00:00"
     }
   ]
 }
