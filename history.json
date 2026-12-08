@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T12:23:41.683549+00:00",
+  "last_updated": "2026-12-08T12:21:47.198681+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -208,6 +208,14 @@
       "youtube_id": "fF_gRZ_bJyk",
       "facebook_id": "1441862567812350",
       "processed_at": "2026-12-07T12:23:41.683337+00:00"
+    },
+    {
+      "note_id": "66756811000000001e01116d",
+      "title": "非常有节目的奶奶",
+      "vi_title": "Bà Nội Chơi Game Hài Hước Nhất Lịch Sử!",
+      "youtube_id": "tZYfpurEcQk",
+      "facebook_id": "1388566539876390",
+      "processed_at": "2026-12-08T12:21:47.198520+00:00"
     }
   ]
 }
