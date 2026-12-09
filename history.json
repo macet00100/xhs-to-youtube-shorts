@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T12:21:47.198681+00:00",
+  "last_updated": "2026-12-09T12:25:20.631844+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -216,6 +216,14 @@
       "youtube_id": "tZYfpurEcQk",
       "facebook_id": "1388566539876390",
       "processed_at": "2026-12-08T12:21:47.198520+00:00"
+    },
+    {
+      "note_id": "6677ccc5000000001f005d28",
+      "title": "非常擅长拿捏玩家的作者",
+      "vi_title": "Tác Giả Game Siêu Mưu Mẹo, Thao Túng Tâm Lý Người Chơi!",
+      "youtube_id": "QRH_6h4Ngug",
+      "facebook_id": "30083349764684558",
+      "processed_at": "2026-12-09T12:25:20.631674+00:00"
     }
   ]
 }
