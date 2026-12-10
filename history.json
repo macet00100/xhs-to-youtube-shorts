@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T12:25:20.631844+00:00",
+  "last_updated": "2026-12-10T12:21:53.058813+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -224,6 +224,14 @@
       "youtube_id": "QRH_6h4Ngug",
       "facebook_id": "30083349764684558",
       "processed_at": "2026-12-09T12:25:20.631674+00:00"
+    },
+    {
+      "note_id": "667d1270000000001f00443a",
+      "title": "非常善解人意的客服",
+      "vi_title": "Nhân viên CSKH siêu lầy lội, có 1-0-2!",
+      "youtube_id": "PB2pyiVHF-o",
+      "facebook_id": "1905077804151365",
+      "processed_at": "2026-12-10T12:21:53.058631+00:00"
     }
   ]
 }
