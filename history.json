@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T12:21:53.058813+00:00",
+  "last_updated": "2026-12-11T06:33:55.932347+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -232,6 +232,14 @@
       "youtube_id": "PB2pyiVHF-o",
       "facebook_id": "1905077804151365",
       "processed_at": "2026-12-10T12:21:53.058631+00:00"
+    },
+    {
+      "note_id": "667eeef4000000001c026eaa",
+      "title": "非常容易被要挟得客服",
+      "vi_title": "Khi CSKH gặp game thủ quá quắt",
+      "youtube_id": "3YwOMCX1QHs",
+      "facebook_id": "1137177302616741",
+      "processed_at": "2026-12-11T06:33:55.932141+00:00"
     }
   ]
 }
