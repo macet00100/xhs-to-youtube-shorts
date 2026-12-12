@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T06:33:55.932347+00:00",
+  "last_updated": "2026-12-12T06:32:03.936946+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -240,6 +240,14 @@
       "youtube_id": "3YwOMCX1QHs",
       "facebook_id": "1137177302616741",
       "processed_at": "2026-12-11T06:33:55.932141+00:00"
+    },
+    {
+      "note_id": "668195ba000000001f004bbf",
+      "title": "非常专业的夜店保安",
+      "vi_title": "Bảo Vệ Quẩy Hết Mình, Khách Quên Lối Về!",
+      "youtube_id": "4oGYFqb7LG8",
+      "facebook_id": "1905770754201453",
+      "processed_at": "2026-12-12T06:32:03.936758+00:00"
     }
   ]
 }
