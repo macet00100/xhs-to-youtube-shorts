@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T06:32:03.936946+00:00",
+  "last_updated": "2026-12-13T05:12:17.408663+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -248,6 +248,14 @@
       "youtube_id": "4oGYFqb7LG8",
       "facebook_id": "1905770754201453",
       "processed_at": "2026-12-12T06:32:03.936758+00:00"
+    },
+    {
+      "note_id": "668310dd000000001f0065be",
+      "title": "非常公平的夜店保安",
+      "vi_title": "Bảo Vệ Đội Cực Gắt, Kiểm Tra An Ninh Quá Đà!",
+      "youtube_id": "ygaaVLfhOXs",
+      "facebook_id": "1810276210082139",
+      "processed_at": "2026-12-13T05:12:17.408488+00:00"
     }
   ]
 }
