@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T05:12:17.408663+00:00",
+  "last_updated": "2026-12-14T04:19:41.837126+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -256,6 +256,14 @@
       "youtube_id": "ygaaVLfhOXs",
       "facebook_id": "1810276210082139",
       "processed_at": "2026-12-13T05:12:17.408488+00:00"
+    },
+    {
+      "note_id": "66858709000000001f004d13",
+      "title": "非常擅长拿捏作者的玩家",
+      "vi_title": "Người chơi bá đạo nhất lịch sử game!",
+      "youtube_id": "3xdA6SxP2OU",
+      "facebook_id": null,
+      "processed_at": "2026-12-14T04:19:41.836942+00:00"
     }
   ]
 }
