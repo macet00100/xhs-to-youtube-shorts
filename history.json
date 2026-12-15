@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T04:19:41.837126+00:00",
+  "last_updated": "2026-12-15T10:47:42.220345+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -264,6 +264,14 @@
       "youtube_id": "3xdA6SxP2OU",
       "facebook_id": null,
       "processed_at": "2026-12-14T04:19:41.836942+00:00"
+    },
+    {
+      "note_id": "6686e0e5000000001f005f42",
+      "title": "非常细心的夜店保安",
+      "vi_title": "Bảo vệ quán bar siêu cẩn thận, khách mang vũ khí cũng thua!",
+      "youtube_id": "8XDXuxJGTDo",
+      "facebook_id": "1898605124920389",
+      "processed_at": "2026-12-15T10:47:42.220113+00:00"
     }
   ]
 }
