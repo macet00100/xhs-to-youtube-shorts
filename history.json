@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T10:47:42.220345+00:00",
+  "last_updated": "2026-12-16T06:30:00.181272+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -272,6 +272,14 @@
       "youtube_id": "8XDXuxJGTDo",
       "facebook_id": "1898605124920389",
       "processed_at": "2026-12-15T10:47:42.220113+00:00"
+    },
+    {
+      "note_id": "6689a86b000000001f007bd3",
+      "title": "非常支持梦想的夜店保安",
+      "vi_title": "Bảo vệ quán bar chơi game cực đỉnh!",
+      "youtube_id": "yqZdYY6I2Bw",
+      "facebook_id": "2686902668454897",
+      "processed_at": "2026-12-16T06:30:00.181070+00:00"
     }
   ]
 }
