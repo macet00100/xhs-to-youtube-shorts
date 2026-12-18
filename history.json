@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T12:18:17.561541+00:00",
+  "last_updated": "2026-12-18T12:23:05.692241+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -288,6 +288,14 @@
       "youtube_id": "mjod_N-KYKU",
       "facebook_id": "1485279312989967",
       "processed_at": "2026-12-17T12:18:17.561400+00:00"
+    },
+    {
+      "note_id": "6690376400000000250022b7",
+      "title": "非常谨慎的杀手",
+      "vi_title": "Sát thủ cẩn thận nhất lịch sử game!",
+      "youtube_id": "Uv58rTvppSs",
+      "facebook_id": "1486091406990136",
+      "processed_at": "2026-12-18T12:23:05.691891+00:00"
     }
   ]
 }
