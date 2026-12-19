@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T12:23:05.692241+00:00",
+  "last_updated": "2026-12-19T12:20:57.143912+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -296,6 +296,14 @@
       "youtube_id": "Uv58rTvppSs",
       "facebook_id": "1486091406990136",
       "processed_at": "2026-12-18T12:23:05.691891+00:00"
+    },
+    {
+      "note_id": "669649380000000025014159",
+      "title": "非常会玩的夜店保安",
+      "vi_title": "Bảo vệ quán bar chơi cực căng khiến ai cũng ngỡ ngàng!",
+      "youtube_id": "m24avxWmtdM",
+      "facebook_id": "1165942059354970",
+      "processed_at": "2026-12-19T12:20:57.143720+00:00"
     }
   ]
 }
