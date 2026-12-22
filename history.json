@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T12:28:34.928846+00:00",
+  "last_updated": "2026-12-22T12:18:21.632959+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -320,6 +320,14 @@
       "youtube_id": "KW0ckdYeTEU",
       "facebook_id": "2111224756237635",
       "processed_at": "2026-12-21T12:28:34.928609+00:00"
+    },
+    {
+      "note_id": "669a9cd800000000250047f2",
+      "title": "情绪非常稳定 想谈吗？",
+      "vi_title": "Cảm xúc cực ổn định, muốn yêu đương không?",
+      "youtube_id": "fhCyeMqZsMs",
+      "facebook_id": "1951841049307359",
+      "processed_at": "2026-12-22T12:18:21.632739+00:00"
     }
   ]
 }
