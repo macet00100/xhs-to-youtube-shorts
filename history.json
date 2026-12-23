@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T12:18:21.632959+00:00",
+  "last_updated": "2026-12-23T12:18:33.465236+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -328,6 +328,14 @@
       "youtube_id": "fhCyeMqZsMs",
       "facebook_id": "1951841049307359",
       "processed_at": "2026-12-22T12:18:21.632739+00:00"
+    },
+    {
+      "note_id": "669d611c00000000250153a6",
+      "title": "《冒险岛枫之传说 经典IP手游试玩》",
+      "vi_title": "Trải Nghiệm Game Đỉnh Cao: Nỗi Nhớ Tuổi Thơ Bùng Nổ!",
+      "youtube_id": "wad6Gm9B1lE",
+      "facebook_id": "3977493189067483",
+      "processed_at": "2026-12-23T12:18:33.465074+00:00"
     }
   ]
 }
