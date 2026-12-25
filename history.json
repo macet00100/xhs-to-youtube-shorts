@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T12:18:33.465236+00:00",
+  "last_updated": "2026-12-25T12:18:39.730656+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -336,6 +336,14 @@
       "youtube_id": "wad6Gm9B1lE",
       "facebook_id": "3977493189067483",
       "processed_at": "2026-12-23T12:18:33.465074+00:00"
+    },
+    {
+      "note_id": "669d46e30000000025002ebf",
+      "title": "心思缜密 情绪稳定 能谈",
+      "vi_title": "Tâm lý siêu vững, pha né đòn đỉnh cao cười bể bụng!",
+      "youtube_id": "3GbPwsZbXRc",
+      "facebook_id": "2216655402391111",
+      "processed_at": "2026-12-25T12:18:39.730454+00:00"
     }
   ]
 }
