@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T12:18:39.730656+00:00",
+  "last_updated": "2026-12-26T12:19:25.375193+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -344,6 +344,14 @@
       "youtube_id": "3GbPwsZbXRc",
       "facebook_id": "2216655402391111",
       "processed_at": "2026-12-25T12:18:39.730454+00:00"
+    },
+    {
+      "note_id": "66a0dfb9000000002701e397",
+      "title": "服务周到 好店 能谈",
+      "vi_title": "Độ xe độ kiểu này ai lại không mê!",
+      "youtube_id": "4-U59CKMngs",
+      "facebook_id": "1721992649514490",
+      "processed_at": "2026-12-26T12:19:25.374976+00:00"
     }
   ]
 }
