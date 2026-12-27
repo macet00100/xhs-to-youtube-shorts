@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T12:19:25.375193+00:00",
+  "last_updated": "2026-12-27T12:25:01.588414+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -352,6 +352,14 @@
       "youtube_id": "4-U59CKMngs",
       "facebook_id": "1721992649514490",
       "processed_at": "2026-12-26T12:19:25.374976+00:00"
+    },
+    {
+      "note_id": "66a7a8e9000000000600c9e9",
+      "title": "奥里给的奇幻漂流",
+      "vi_title": "Chuyến Phiêu Lưu Trượt Nước Siêu Bựa Của Oli! 🌊",
+      "youtube_id": "iI4UIcTMkS8",
+      "facebook_id": "3931022803716927",
+      "processed_at": "2026-12-27T12:25:01.588153+00:00"
     }
   ]
 }
