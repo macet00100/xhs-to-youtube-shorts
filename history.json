@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T12:20:48.012303+00:00",
+  "last_updated": "2026-12-30T12:22:08.425780+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -368,6 +368,14 @@
       "youtube_id": "-HLhUNHlCsk",
       "facebook_id": "1213877274839272",
       "processed_at": "2026-12-28T12:20:48.012066+00:00"
+    },
+    {
+      "note_id": "66aa7cf4000000000600d402",
+      "title": "过马路一定得听指挥",
+      "vi_title": "Đi qua đường mà không nhìn đèn đỏ và cái kết hú hồn!",
+      "youtube_id": "MvIBDkDrufY",
+      "facebook_id": "2083400582371219",
+      "processed_at": "2026-12-30T12:22:08.425553+00:00"
     }
   ]
 }
