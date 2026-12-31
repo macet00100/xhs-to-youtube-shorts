@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T12:22:08.425780+00:00",
+  "last_updated": "2026-12-31T12:21:02.034835+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -376,6 +376,14 @@
       "youtube_id": "MvIBDkDrufY",
       "facebook_id": "2083400582371219",
       "processed_at": "2026-12-30T12:22:08.425553+00:00"
+    },
+    {
+      "note_id": "66ad1050000000000600c732",
+      "title": "挣得不够喂的",
+      "vi_title": "Nuôi sư tử cưng tốn hơn nuôi khủng long?",
+      "youtube_id": "cX2bl-Vdc28",
+      "facebook_id": "1649050116526396",
+      "processed_at": "2026-12-31T12:21:02.034614+00:00"
     }
   ]
 }
