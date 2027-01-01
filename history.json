@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T12:21:02.034835+00:00",
+  "last_updated": "2027-01-01T12:21:38.184253+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -384,6 +384,14 @@
       "youtube_id": "cX2bl-Vdc28",
       "facebook_id": "1649050116526396",
       "processed_at": "2026-12-31T12:21:02.034614+00:00"
+    },
+    {
+      "note_id": "66aea46c000000000600c9e1",
+      "title": "我被一家游戏公司抄袭了",
+      "vi_title": "Bị công ty game lớn 'đạo nhái', tôi phải làm sao?",
+      "youtube_id": "2SAY-Gbf7zo",
+      "facebook_id": "1852120009388416",
+      "processed_at": "2027-01-01T12:21:38.183996+00:00"
     }
   ]
 }
