@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T12:21:38.184253+00:00",
+  "last_updated": "2027-01-02T12:20:45.030959+00:00",
   "target_user_id": "6542ed2b00000000300323af",
   "processed_notes": [
     {
@@ -392,6 +392,14 @@
       "youtube_id": "2SAY-Gbf7zo",
       "facebook_id": "1852120009388416",
       "processed_at": "2027-01-01T12:21:38.183996+00:00"
+    },
+    {
+      "note_id": "66afc04c000000002701d146",
+      "title": "拯救赛博狗",
+      "vi_title": "Cứu Em Chó Tóc Dài Khỏi Bụi Bẩn! Xem Ngay!",
+      "youtube_id": "GFXtJHldc8E",
+      "facebook_id": "1712937896935415",
+      "processed_at": "2027-01-02T12:20:45.030750+00:00"
     }
   ]
 }
